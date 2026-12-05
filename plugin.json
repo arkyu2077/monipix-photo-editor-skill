@@ -1,14 +1,14 @@
 {
   "name": "monipix-photo-editor",
   "displayName": "Monipix AI Photo Editor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Precision AI photo editing in ChatGPT: remove objects, edit text in photos, change backgrounds, relight, and retouch with Monipix.",
   "author": {
     "name": "Monipix",
     "url": "https://monipix.com"
   },
   "homepage": "https://monipix.com/tools/image-to-image",
-  "repository": "https://github.com/arkyu2077/monipix-photo-editor-skill",
+  "repository": "https://github.com/monipix/ai-photo-editor-skill",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Replace the cluttered background of this product photo with a clean warm studio backdrop and natural contact shadow",
