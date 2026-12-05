@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "monipix-photo-editor": {
+    "api": {
       "serverUrl": "https://photo-editor.plugins.monipix.com/mcp"
     }
   }

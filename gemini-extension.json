@@ -1,6 +1,6 @@
 {
   "name": "monipix-photo-editor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Precision AI photo editing in ChatGPT: remove objects, edit text in photos, change backgrounds, relight, and retouch with Monipix.",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {
